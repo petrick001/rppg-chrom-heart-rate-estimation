@@ -1,0 +1,16 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Large/raw videos
+after-exercise/vid.avi
+after-exercise/*.avi
+after-exercise/*.mp4
+
+# Generated MATLAB files
+after-exercise/rgbTraces.mat
+after-exercise/pulseTrace.mat
+
+# Temporary files
+.DS_Store
+Thumbs.db
